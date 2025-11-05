@@ -1,0 +1,17 @@
+services:
+  ollama:
+    image: ollama/ollama
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ./ollama:/root/.ollama
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: open-webui
+    ports:
+      - "8080:8080"
+    environment:
+      API_URL: http://ollama:11434
+      # 今回はローカルで実行するため、認証を無効化しています。
+      WEBUI_AUTH: "False"

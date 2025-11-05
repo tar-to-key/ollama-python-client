@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ollama data directory (contains models and runtime data)
+ollama/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+.cache/
+
+# Environment variables
+.env
+.env.local
+
+# Claude Code settings (contains personal configuration)
+.claude/
+
+# uv lock file (optional - can be committed for reproducibility)
+# uv.lock
+
+# Python version file (optional)
+# .python-version
+
+# Docker volumes and data
+docker-compose.override.yml
